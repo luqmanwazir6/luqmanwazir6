@@ -1,16 +1,25 @@
-## Hi there 👋
+### Muhammad Luqman (Luqman khan)
 
-<!--
-**luqmanwazir6/luqmanwazir6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Web Developer | React.js • Next.js • Node.js • MongoDB**
 
-Here are some ideas to get you started:
+I build clean, scalable, and user-focused web applications, from interactive frontends to robust backend systems and SaaS platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 **Portfolio:** https://luqman-khan.vercel.app/
+- 💻 **Frontend:** React.js, Next.js, JavaScript, TypeScript, Tailwind CSS
+- ⚙️ **Backend:** Node.js, Express.js, REST APIs
+- 🗄️ **Database:** MongoDB, Firebase, Supabase
+- 🛠️ **Tools:** Git, GitHub, Postman, Docker, Vercel
+- 🎓 **Certification:** Google AI Professional Certificate (Coursera)
+
+### Featured Projects
+
+- **Cabbi World** — Multi-service super app.
+- **D-Linkify** — Digital business card platform.
+- **D.I. Khan Service Finder** — Local service discovery platform.
+- **Scholar Motive** — Scholarship application platform.
+
+### Let's Connect
+
+Open to freelance projects, SaaS development, and software engineering collaborations.
+
+**Portfolio:** https://luqman-khan.vercel.app/
